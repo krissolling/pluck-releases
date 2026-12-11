@@ -3,12 +3,12 @@
     <channel>
         <title>Pluck</title>
         <item>
-            <title>2.13.3</title>
-            <pubDate>Wed, 25 Nov 2026 17:48:51 +0000</pubDate>
-            <sparkle:version>105</sparkle:version>
-            <sparkle:shortVersionString>2.13.3</sparkle:shortVersionString>
+            <title>2.14.0</title>
+            <pubDate>Fri, 11 Dec 2026 14:46:31 +0000</pubDate>
+            <sparkle:version>106</sparkle:version>
+            <sparkle:shortVersionString>2.14.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/krissolling/pluck-releases/releases/download/v2.13.3/Pluck-2.13.3.zip" length="210089354" type="application/octet-stream" sparkle:edSignature="kNkTnRDQeEjdwwRalpVlHhc2WcAJ/4ooDfrltRAOaXtX96TedPaSq5sbuII4FS6kUshubcrsNAeQAFFh8igdAA=="/>
+            <enclosure url="https://github.com/krissolling/pluck-releases/releases/download/v2.14.0/Pluck-2.14.0.zip" length="210093227" type="application/octet-stream" sparkle:edSignature="Os76tzg+IBAhOpaHXoOTsyP2k6fF3gqqYNMJj7267SaNljQFFkuNUSIvhk8+CgsWWPH1o6/+C/Baj7U/Icg8Ag=="/>
         </item>
     </channel>
 </rss>
