@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "version": "2.15.0",
-  "build": 109,
-  "sourceCommit": "235fdf97bc1ddf4d4c2cd3044529d9581c84d0c1",
-  "sourceTree": "9f8080d6f189166f7eb4fc41682ffb1fcf01d925",
-  "previousSourceCommit": "e891179c7114eff7e5ef336a560ffd0cc8b4e17e",
+  "version": "2.15.1",
+  "build": 110,
+  "sourceCommit": "58593fa788ad810b9d2d5c9e26ca98dd66d72b2d",
+  "sourceTree": "83e8ceaa37bf7980e1e5dbbafd2b522135cd3c64",
+  "previousSourceCommit": "235fdf97bc1ddf4d4c2cd3044529d9581c84d0c1",
   "requiredFixCommits": [
     "78f73fb13cb503977b34a8e0306b85ffacf5567a"
   ],
   "artifacts": {
-    "Pluck-2.15.0.zip": "7ed46c5e200bf0c692d1e005e4bee031bb62450e5a087ca4d21678cd21c30dfb",
-    "Pluck-2.15.0.dmg": "239accf5d18457ce4bb11a2a3851e21fb7e3cea60a0635958fc3f741872d621f"
+    "Pluck-2.15.1.zip": "ca9e05a1bb479be84a13dc6493fdd1259999c71fd9c34e7ebb0cceec4bb547ec",
+    "Pluck-2.15.1.dmg": "f62da048032434fa9a5c67abf04cb8e9af43b7140b0d9a175278cdfc895072d8"
   }
 }
